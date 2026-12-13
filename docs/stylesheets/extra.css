@@ -1,0 +1,76 @@
+
+/* CAE Engineering Hub - Hero Banner */
+
+.hero {
+    background: linear-gradient(120deg, #082b55, #0756a3);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+    overflow: hidden;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.hero .tagline {
+    color: #45d5f5;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.hero p {
+    color: #e6f1ff;
+    font-size: 1rem;
+    max-width: 700px;
+}
+
+.hero .hero-button {
+    display: inline-block;
+    background: #0878ed;
+    color: white;
+    padding: 11px 23px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.hero .hero-button:hover {
+    background: #00a6d9;
+    color: white;
+}
+
+
+/* Two-column Hero Banner */
+
+.hero-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-visual img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .hero-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 30px 20px;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
