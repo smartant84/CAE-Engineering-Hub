@@ -12,7 +12,9 @@ repo_name = "smartant84/CAE-Engineering-Hub"
 
 nav = [
   {"Home" = "index.md"},
-  {"Structural Analysis" = "structural/index.md"},
+  {"PrePost" = "01_prepost/index.md"},
+  {"Structural Analysis" = "02_structural/index.md"},
+  {"LS-DYNA" = "03_lsdyna/index.md"},
   {"CFD" = "cfd/index.md"},
   {"Python for CAE" = "python/index.md"},
   {"Engineering Tools" = "tools/index.md"},
