@@ -1,14 +1,13 @@
 [project]
-
-site_url = "https://smartant84.github.io/cae-engineering-hub/"
+site_url = "https://smartant84.github.io/CAE-Engineering-Hub/"
 site_name = "CAE Engineering Hub"
 site_description = "Engineering Simulation | Knowledge Sharing | Automation"
 site_author = "CAE Engineering"
 
 # copyright = "Copyright &copy; 2026 Your name"
 
-repo_url = "https://github.com/YOUR_USERNAME/cae-engineering-hub"
-repo_name = "smartant84/cae-engineering-hub"
+repo_url = "https://github.com/smartant84/CAE-Engineering-Hub"
+repo_name = "smartant84/CAE-Engineering-Hub"
 # edit_uri = "edit/main/docs/"
 
 nav = [
